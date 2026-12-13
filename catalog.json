@@ -1,0 +1,36 @@
+{
+  "apps": [
+    {
+      "id": "video-downloader",
+      "name": "Matra Video Downloader",
+      "tagline": "Download videos and audio from YouTube, TikTok, X, Instagram and 1,000+ other sites.",
+      "repo": "xMatthewv/Matra",
+      "asset": "Matra-Video-Downloader-Setup.exe",
+      "inno_app_id": "{8F6B2C1E-5A4D-4E7B-9C3F-2D1A6B8E4F70}",
+      "exe": "Matra Video Downloader.exe",
+      "folder": "Matra Video Downloader",
+      "icon": "apps/video-downloader.png",
+      "category": "Video",
+      "description": "Save videos and audio from YouTube, TikTok, X/Twitter, Instagram, Facebook, Reddit, Vimeo, Twitch, SoundCloud and more than 1,000 other sites.\n\nPick any quality from 4K down to a small phone-friendly file, or grab just the audio as MP3, M4A, WAV or FLAC. Paste several links at once, save only part of a video, add subtitles, and pause and resume downloads even after a restart.\n\nIt keeps its download engine up to date by itself, so it keeps working when sites change.",
+      "screenshots": []
+    },
+    {
+      "id": "banner",
+      "name": "Matra Banner",
+      "tagline": "Turn any video or link into an animated profile banner or avatar, ready to upload.",
+      "repo": "xMatthewv/Matra-Banner",
+      "asset": "Matra-Banner-Setup.exe",
+      "inno_app_id": "{81C95FCD-C0DE-4066-AE8D-A4BC827DB018}",
+      "exe": "Matra Banner.exe",
+      "folder": "Matra Banner",
+      "icon": "apps/banner.png",
+      "category": "Video",
+      "description": "Open a video file or paste a link, drag a box over the part you want and pick the moment on a thumbnail timeline. Matra Banner makes a looping GIF sized for a profile banner (680 × 240), a server banner (960 × 540), an avatar, or any custom size.\n\nA live preview shows exactly what you'll get, with guides for where Discord puts your avatar and server name. Add text, adjust colour and light, change speed, or make a seamless boomerang loop.\n\nIt works out the real file size as you go and keeps every GIF under Discord's 10 MB limit by itself, then shows how it'll look on Discord before you save.",
+      "screenshots": [
+        "shots/banner-1.png",
+        "shots/banner-2.png",
+        "shots/banner-3.png"
+      ]
+    }
+  ]
+}
