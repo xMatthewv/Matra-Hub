@@ -26,6 +26,7 @@ One small app that installs and keeps every free Matra tool up to date.
 | 🖼 | **[Matra Banner](https://github.com/xMatthewv/Matra-Banner)** | Turn any video or link into an animated Discord profile banner or avatar, ready to upload. |
 | 🎞 | **[Matra Convert](https://github.com/xMatthewv/Matra-Convert)** | Convert and shrink any video: change the size or format, or fit it under 10 MB for Discord. |
 | 🔒 | **[Matra Protect](https://github.com/xMatthewv/Matra-Protect)** | Keep private files and notes in encrypted vaults, and lock any file with a password. |
+| 📲 | **[Matra Send](https://github.com/xMatthewv/Matra-Send)** | Send photos, videos and files between your phone and your PC. Scan a code, nothing to install on the phone. |
 
 New Matra apps appear in the Hub automatically. There's nothing to update or reinstall.
 
