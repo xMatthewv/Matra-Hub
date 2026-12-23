@@ -49,6 +49,24 @@
         "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/convert-2.png",
         "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/convert-3.png"
       ]
+    },
+    {
+      "id": "protect",
+      "name": "Matra Protect",
+      "tagline": "Keep private files and notes in encrypted vaults, and lock any file with a password.",
+      "repo": "xMatthewv/Matra-Protect",
+      "asset": "Matra-Protect-Setup.exe",
+      "inno_app_id": "{85966EC4-D256-4D0C-9769-2003A338FBEE}",
+      "exe": "Matra Protect.exe",
+      "folder": "Matra Protect",
+      "icon": "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/icons/protect.png",
+      "category": "Security",
+      "description": "Keep private files and notes in encrypted vaults on your own PC. Open them with a PIN, a password or Windows Hello, and preview pictures, videos and documents without unpacking them.\n\nTurn any file or folder into a password-protected .matra file you can store or send anywhere, or use Secure Share to make files that only the people you choose can open.\n\nVaults lock by themselves when you step away, and every vault has a recovery key in case you forget your PIN. Uninstalling the app never deletes your vaults.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/protect-1.png",
+        "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/protect-2.png",
+        "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/protect-3.png"
+      ]
     }
   ]
 }
