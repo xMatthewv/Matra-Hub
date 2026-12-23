@@ -67,6 +67,24 @@
         "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/protect-2.png",
         "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/protect-3.png"
       ]
+    },
+    {
+      "id": "send",
+      "name": "Matra Send",
+      "tagline": "Send photos, videos and files between your phone and your PC. Scan a code, nothing to install on the phone.",
+      "repo": "xMatthewv/Matra-Send",
+      "asset": "Matra-Send-Setup.exe",
+      "inno_app_id": "{49C7300D-13E5-4482-A31F-70B138B1596C}",
+      "exe": "Matra Send.exe",
+      "folder": "Matra Send",
+      "icon": "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/icons/send.png",
+      "category": "Files",
+      "description": "Point your phone's camera at the code on your PC, tap the link, and pick what to send. It works both ways, with iPhone and Android.\n\nFiles go straight across your own Wi-Fi and are encrypted on the way. They never touch the internet, and there's no account.\n\nYour PC asks before a phone connects, and both screens show the same number so you know it's yours. If the Wi-Fi drops or the phone sleeps, it carries on where it stopped.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/send-1.png",
+        "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/send-2.png",
+        "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/send-3.png"
+      ]
     }
   ]
 }
