@@ -31,6 +31,24 @@
         "shots/banner-2.png",
         "shots/banner-3.png"
       ]
+    },
+    {
+      "id": "convert",
+      "name": "Matra Convert",
+      "tagline": "Convert and shrink any video: change the size or format, or fit it under 10 MB for Discord.",
+      "repo": "xMatthewv/Matra-Convert",
+      "asset": "Matra-Convert-Setup.exe",
+      "inno_app_id": "{6E3B7C2A-91D4-4F5E-A8C1-3D7F0B2E9A64}",
+      "exe": "Matra Convert.exe",
+      "folder": "Matra Convert",
+      "icon": "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/icons/convert.png",
+      "category": "Video",
+      "description": "Drop in any video and click a preset like Discord, iPhone or YouTube, or choose the details yourself: 4K down to 480p, H.264 that plays everywhere, H.265 at about half the size, or AV1 for the smallest files.\n\nSee the finished size before you start, and compare the original and the result side by side with a slider. Crop, rotate and remove black bars, burn in subtitles, or save just the sound as MP3, M4A or WAV.\n\nSet a watch folder and new recordings convert by themselves. Right-click a video in File Explorer to send it over. It uses your graphics card for speed, and the HandBrake engine inside stays up to date by itself.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/convert-1.png",
+        "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/convert-2.png",
+        "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/convert-3.png"
+      ]
     }
   ]
 }

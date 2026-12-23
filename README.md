@@ -24,6 +24,7 @@ One small app that installs and keeps every free Matra tool up to date.
 |---|---|---|
 | 🎬 | **[Matra Video Downloader](https://github.com/xMatthewv/Matra)** | Download videos and audio from YouTube, TikTok, X, Instagram and 1,000+ other sites. |
 | 🖼 | **[Matra Banner](https://github.com/xMatthewv/Matra-Banner)** | Turn any video or link into an animated Discord profile banner or avatar, ready to upload. |
+| 🎞 | **[Matra Convert](https://github.com/xMatthewv/Matra-Convert)** | Convert and shrink any video: change the size or format, or fit it under 10 MB for Discord. |
 
 New Matra apps appear in the Hub automatically. There's nothing to update or reinstall.
 
