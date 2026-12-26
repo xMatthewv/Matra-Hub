@@ -1,4 +1,16 @@
 {
+  "coming_soon": [
+    {
+      "id": "clip",
+      "name": "Matra Clip",
+      "icon": "apps/clip.png"
+    },
+    {
+      "id": "space",
+      "name": "Matra Space",
+      "icon": "apps/space.png"
+    }
+  ],
   "apps": [
     {
       "id": "video-downloader",
