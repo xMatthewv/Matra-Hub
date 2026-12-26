@@ -69,21 +69,21 @@
       ]
     },
     {
-      "id": "send",
-      "name": "Matra Send",
-      "tagline": "Send photos, videos and files between your phone and your PC. Scan a code, nothing to install on the phone.",
-      "repo": "xMatthewv/Matra-Send",
-      "asset": "Matra-Send-Setup.exe",
-      "inno_app_id": "{49C7300D-13E5-4482-A31F-70B138B1596C}",
-      "exe": "Matra Send.exe",
-      "folder": "Matra Send",
-      "icon": "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/icons/send.png",
-      "category": "Files",
-      "description": "Point your phone's camera at the code on your PC, tap the link, and pick what to send. It works both ways, with iPhone and Android.\n\nFiles go straight across your own Wi-Fi and are encrypted on the way. They never touch the internet, and there's no account.\n\nYour PC asks before a phone connects, and both screens show the same number so you know it's yours. If the Wi-Fi drops or the phone sleeps, it carries on where it stopped.",
+      "id": "connect",
+      "name": "Matra Connect",
+      "tagline": "See, control and record your phone's screen on your PC, and send files both ways. Android and iPhone.",
+      "repo": "xMatthewv/Matra-Connect",
+      "asset": "Matra-Connect-Setup.exe",
+      "inno_app_id": "{CFA51D4D-249E-4F70-82A4-38BC058BD60D}",
+      "exe": "Matra Connect.exe",
+      "folder": "Matra Connect",
+      "icon": "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/icons/connect.png",
+      "category": "Video",
+      "description": "Scan a QR code with your Android phone, or tap Screen Mirroring on your iPhone, and its screen shows up on your PC with sound.\n\nYou get your phone's full picture, up to 4K and up to 120 FPS on phones that manage it. On Android you can use your mouse and keyboard, copy and paste both ways, drop files in, and use the phone's camera.\n\nRecord in full quality, take screenshots, or save the last minute with instant replay. Draw on the picture, add your webcam and voice, copy text out of it, or go live to YouTube and Twitch.\n\nSend photos, videos and files between your phone and your PC over your own Wi-Fi. Scan a code and there's nothing to install on the phone.\n\nShow up to four phones at once, play phone games with a controller or your keyboard, and open Android apps in their own window. There's no account and no website in the middle.",
       "screenshots": [
-        "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/send-1.png",
-        "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/send-2.png",
-        "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/send-3.png"
+        "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/connect-1.png",
+        "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/connect-2.png",
+        "https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/connect-3.png"
       ]
     }
   ]
